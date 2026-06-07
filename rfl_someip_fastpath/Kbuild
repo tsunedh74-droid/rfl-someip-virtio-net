@@ -1,0 +1,2 @@
+obj-$(CONFIG_SOMEIP_FASTPATH) += someip_fastpath.o
+someip_fastpath-objs := src/lib.o src/someip_parser.o src/netfilter_hook.o
